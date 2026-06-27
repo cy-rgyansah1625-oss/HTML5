@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Rebecca Gyansah, Cybersecurity Student</title>
+  <meta name="description" content="Personal academic website of Rebecca Gyansah, Cybersecurity student at UMaT.">
+  <style>
+    :root {
+      --dark: #1c1c1c;
+      --maroon: #7a1f2b;
+      --maroon-light: #9c2f3d;
+      --bg: #f7f5f2;
+      --white: #ffffff;
+      --text: #1a1a1a;
+      --muted: #5c5c5c;
+      --border: #d9d3cc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--dark);
+      color: var(--white);
+      padding: 20px 30px;
+    }
+
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header .brand span {
+      color: var(--maroon-light);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 12px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+
+    nav a:hover,
+    nav a:focus,
+    nav a.active {
+      background-color: var(--maroon);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 25px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      color: var(--dark);
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: var(--dark);
+      border-left: 5px solid var(--maroon);
+      padding-left: 12px;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    h3 {
+      color: var(--maroon);
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--maroon);
+    }
+
+    a:hover {
+      color: var(--dark);
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul, ol {
+      margin: 10px 0 10px 25px;
+    }
+
+    .hero {
+      background-color: var(--dark);
+      color: var(--white);
+      text-align: center;
+      padding: 60px 25px;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--maroon-light);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      color: var(--white);
+    }
+
+    .hero p {
+      color: #cfcfcf;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    aside.sidebar {
+      background-color: var(--white);
+      border-left: 4px solid var(--maroon);
+      padding: 18px;
+      margin-top: 20px;
+    }
+
+    .welcome-card {
+      background-color: var(--white);
+      border-radius: 10px;
+      padding: 30px 30px 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+
+    .welcome-card > p {
+      color: var(--muted);
+    }
+
+    aside.sidebar.quick-facts {
+      background-color: var(--bg);
+      border-left: 4px solid var(--maroon-light);
+      border-radius: 8px;
+    }
+
+    aside.sidebar.quick-facts ul {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    aside.sidebar.quick-facts li {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    aside.sidebar.quick-facts li:last-child {
+      border-bottom: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--white);
+    }
+
+    caption {
+      font-weight: bold;
+      color: var(--dark);
+      padding-bottom: 10px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--dark);
+      color: var(--white);
+    }
+
+    tr:nth-child(even) {
+      background-color: var(--bg);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .gallery-grid figure {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-grid figcaption {
+      padding: 10px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    form {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 25px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      margin-top: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+
+    button {
+      margin-top: 18px;
+      background-color: var(--maroon);
+      color: var(--white);
+      border: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: var(--dark);
+    }
+
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .video-wrap iframe,
+    .video-wrap video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-wrap.portrait {
+      max-width: 260px;
+      height: 260px;
+      margin: 0 auto;
+      padding-bottom: 0;
+      background-color: #000;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      border: 3px solid var(--white);
+    }
+
+    .video-wrap.portrait video {
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: var(--dark);
+      color: #cfcfcf;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">Rebecca<span>Gyansah</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="images/profile.jpg" alt="Portrait of Rebecca Gyansah smiling outdoors">
+    <h1>Rebecca Gyansah</h1>
+    <p>BSc Cybersecurity Student, University of Mines and Technology (UMaT)</p>
+  </section>
+
+  <main>
+    <section id="welcome" class="welcome-card">
+      <h2>Welcome to My Academic Website</h2>
+      <p>
+        Hello and welcome! This site is a window into my academic journey as a Cybersecurity
+        student at the University of Mines and Technology. Here you can learn more about my
+        background, browse the courses I am registered for this semester, view a gallery of
+        moments from my campus life, and get in touch with me.
+      </p>
+      <aside class="sidebar quick-facts">
+        <h3>Quick Facts</h3>
+        <ul>
+          <li>Student ID: FCM.41.018.092.25</li>
+          <li>Programme: BSc Cybersecurity</li>
+          <li>Institution: University of Mines and Technology, Tarkwa</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="explore">
+      <h2>Explore the Site</h2>
+      <ol>
+        <li><a href="about.html">About Me</a>: my background, education and interests.</li>
+        <li><a href="courses.html">Courses</a>: the courses I am registered for this semester.</li>
+        <li><a href="gallery.html">Gallery</a>: a collection of photos from campus life.</li>
+        <li><a href="contact.html">Contact</a>: how to reach me.</li>
+      </ol>
+    </section>
+
+    <section id="learn-more">
+      <h2>Featured Video</h2>
+      <p>
+        Beyond academics, I enjoy exploring Ghana's culture and tourism. Here's a short feature on
+        a travel and tour agency in Ghana that I found inspiring. You can also visit my
+        <a href="about.html">About Me</a> page or read more at the
+        <a href="https://www.umat.edu.gh" target="_blank" rel="noopener">official UMaT website</a>.
+      </p>
+      <div class="video-wrap portrait">
+        <video controls preload="metadata">
+          <source src="media/tour_agency.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Rebecca Gyansah</p>
+    <p>Student ID: FCM.41.018.092.25</p>
+    <p>&copy; 2026 Rebecca Gyansah. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
